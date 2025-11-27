@@ -1,0 +1,333 @@
+[
+  {
+    "model": "Tata Nexon",
+    "variant_family": "ICE",
+    "segment": "Compact SUV",
+    "body_type": "SUV",
+    "fuel_types": ["Petrol", "Diesel", "CNG"],
+    "transmission_options": ["Manual", "AMT", "DCA (DCT on select petrol variants)"],
+    "engine_options": [
+      {
+        "name": "1.2L Turbocharged Revotron Petrol",
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "max_power_ps": 120,
+        "max_torque_nm": 170
+      },
+      {
+        "name": "1.5L Turbocharged Revotorq Diesel",
+        "displacement_cc": 1497,
+        "cylinders": 4,
+        "max_power_ps": 115,
+        "max_torque_nm": 260
+      }
+    ],
+    "claimed_mileage": {
+      "petrol_kmpl_approx": "17–20",
+      "diesel_kmpl_approx": "22–24",
+      "cng_km_per_kg_approx": "24–27"
+    },
+    "seating_capacity": 5,
+    "safety_rating": "5-star GNCAP (previous-gen; repositioned as Bharat-NCAP equivalent on newer model)",
+    "ex_showroom_price_range_inr": "≈ ₹7.3–13.5 lakh (varies by city & variant; GST cuts can change this)",
+    "key_features_highlights": [
+      "Level 2 ADAS on higher variants",
+      "6 airbags (selected variants), ESC, hill hold",
+      "10.25\" touchscreen + digital cluster",
+      "Connected car features, ventilated seats on top trims",
+      "Dark & Red Dark editions available"
+    ],
+    "notes": "Use brochure & dealer systems for exact variant-wise prices and features."
+  },
+  {
+    "model": "Tata Harrier",
+    "variant_family": "ICE",
+    "segment": "Mid-size SUV",
+    "body_type": "SUV",
+    "fuel_types": ["Diesel"],
+    "transmission_options": ["Manual", "6-speed Automatic"],
+    "engine_options": [
+      {
+        "name": "2.0L Kryotec Turbo Diesel (approx 2.0L / 1956 cc)",
+        "displacement_cc": 1956,
+        "cylinders": 4,
+        "max_power_ps": 170,
+        "max_torque_nm": 350
+      }
+    ],
+    "claimed_mileage": {
+      "diesel_kmpl_approx": "14–16.5"
+    },
+    "seating_capacity": 5,
+    "safety_rating": "5-star Bharat-NCAP",
+    "ex_showroom_price_range_inr": "≈ ₹15–26 lakh (post-GST reductions; check dealer for latest)",
+    "key_features_highlights": [
+      "Panoramic sunroof",
+      "ADAS with lane keep, AEB, adaptive cruise (select variants)",
+      "Large touchscreen (≈12.3\") + premium sound",
+      "Multiple terrain modes via ESP",
+      "Available in special editions like Dark, Red Dark, Adventure X"
+    ],
+    "notes": "Updated 2025 lineup with fewer but more feature-loaded variants."
+  },
+  {
+    "model": "Tata Safari",
+    "variant_family": "ICE",
+    "segment": "3-row SUV",
+    "body_type": "SUV",
+    "fuel_types": ["Diesel"],
+    "transmission_options": ["Manual", "Automatic"],
+    "engine_options": [
+      {
+        "name": "2.0L Kryotec Turbo Diesel",
+        "displacement_cc": 1956,
+        "cylinders": 4,
+        "max_power_ps": 170,
+        "max_torque_nm": 350
+      }
+    ],
+    "claimed_mileage": {
+      "diesel_kmpl_approx": "14–16.3"
+    },
+    "seating_capacity": 6,
+    "alt_seating": "6 or 7 depending on variant",
+    "safety_rating": "5-star Bharat-NCAP",
+    "ex_showroom_price_range_inr": "≈ ₹16–27.5 lakh (post-GST reductions; varies by city)",
+    "key_features_highlights": [
+      "Captain seats option in 6-seater variants",
+      "Panoramic sunroof on higher variants",
+      "ADAS, 360° camera, ventilated seats (select variants)",
+      "Premium interiors with large touchscreen + digital cluster"
+    ],
+    "notes": "Positioned above Harrier as the flagship 3-row diesel SUV."
+  },
+  {
+    "model": "Tata Punch",
+    "variant_family": "ICE",
+    "segment": "Micro SUV",
+    "body_type": "SUV",
+    "fuel_types": ["Petrol", "CNG"],
+    "transmission_options": ["Manual", "AMT"],
+    "engine_options": [
+      {
+        "name": "1.2L Revotron Petrol",
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "max_power_ps": 86,
+        "max_torque_nm": 113
+      }
+    ],
+    "claimed_mileage": {
+      "petrol_kmpl_approx": "18.8–20.1",
+      "cng_km_per_kg_approx": "26–27"
+    },
+    "seating_capacity": 5,
+    "safety_rating": "5-star Global-NCAP (earlier test)",
+    "ex_showroom_price_range_inr": "≈ ₹6–10 lakh",
+    "key_features_highlights": [
+      "High ground clearance (~187–190 mm)",
+      "SUV-like stance in a compact footprint",
+      "Touchscreen with Android Auto & Apple CarPlay on higher trims",
+      "iCNG dual-cylinder configuration in boot on CNG variants"
+    ],
+    "notes": "Very popular among first-time SUV buyers; emphasize safety + city usability."
+  },
+  {
+    "model": "Tata Altroz",
+    "variant_family": "ICE",
+    "segment": "Premium hatchback",
+    "body_type": "Hatchback",
+    "fuel_types": ["Petrol", "Diesel", "CNG"],
+    "transmission_options": ["Manual", "DCA (dual-clutch on petrol)"],
+    "engine_options": [
+      {
+        "name": "1.2L Revotron Petrol",
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "max_power_ps": 86,
+        "max_torque_nm": 113
+      },
+      {
+        "name": "1.5L Turbo Diesel (select variants)",
+        "displacement_cc": 1497,
+        "cylinders": 4,
+        "max_power_ps": 90,
+        "max_torque_nm": 200
+      }
+    ],
+    "claimed_mileage": {
+      "petrol_kmpl_approx": "18–20",
+      "diesel_kmpl_approx": "23–25",
+      "cng_km_per_kg_approx": "28–30"
+    },
+    "seating_capacity": 5,
+    "safety_rating": "5-star Global-NCAP (earlier test)",
+    "ex_showroom_price_range_inr": "≈ ₹6.8–11.5 lakh",
+    "key_features_highlights": [
+      "Premium interior with 9\" touchscreen on higher variants",
+      "Multiple powertrain options (Petrol / Diesel / CNG)",
+      "Good highway stability and handling",
+      "Feature-rich with cruise control, connected tech on top trims"
+    ],
+    "notes": "Position this as a premium hatch with strong safety + multiple fuel choices."
+  },
+  {
+    "model": "Tata Tiago",
+    "variant_family": "ICE",
+    "segment": "Entry hatchback",
+    "body_type": "Hatchback",
+    "fuel_types": ["Petrol", "CNG"],
+    "transmission_options": ["Manual", "AMT"],
+    "engine_options": [
+      {
+        "name": "1.2L Revotron Petrol",
+        "displacement_cc": 1199,
+        "cylinders": 3,
+        "max_power_ps": 85,
+        "max_torque_nm": 113
+      }
+    ],
+    "claimed_mileage": {
+      "petrol_kmpl_approx": "19–23",
+      "cng_km_per_kg_approx": "27–28"
+    },
+    "seating_capacity": 5,
+    "safety_rating": "4-star Global-NCAP (earlier test)",
+    "ex_showroom_price_range_inr": "≈ ₹5.7–8.5 lakh",
+    "key_features_highlights": [
+      "Great value entry hatch with good build",
+      "Touchscreen with Android Auto/Apple CarPlay on higher variants",
+      "Dual-tone colour options",
+      "iCNG variants with factory CNG setup"
+    ],
+    "notes": "Ideal for budget-focused & first-time car buyers; emphasize low running cost on CNG."
+  },
+  {
+    "model": "Tata Tiago.ev",
+    "variant_family": "EV",
+    "segment": "Electric hatchback",
+    "body_type": "Hatchback",
+    "fuel_types": ["Electric"],
+    "battery_options": [
+      {
+        "pack_kwh": 19.2,
+        "claimed_range_km_midc": 223
+      },
+      {
+        "pack_kwh": 24,
+        "claimed_range_km_midc": 293
+      }
+    ],
+    "motor_output": {
+      "max_power_kw_approx": 55,
+      "max_power_bhp_approx": 74,
+      "max_torque_nm_approx": 114
+    },
+    "charging_dc_fast": "≈10–80% in under 60 min (DC fast; varies by charger rating)",
+    "seating_capacity": 5,
+    "ex_showroom_price_range_inr": "≈ ₹8–11.5 lakh (depending on battery & variant)",
+    "key_features_highlights": [
+      "Most affordable EV hatch in Tata lineup",
+      "Two battery sizes to choose from",
+      "Ideal for city usage with low running cost",
+      "Blue accents & EV-specific styling cues"
+    ],
+    "notes": "Good to mention home charging convenience and low cost per km vs petrol."
+  },
+  {
+    "model": "Tata Nexon.ev",
+    "variant_family": "EV",
+    "segment": "Compact electric SUV",
+    "body_type": "SUV",
+    "fuel_types": ["Electric"],
+    "battery_options": [
+      {
+        "name": "Medium Range (MR)",
+        "pack_kwh_approx": 30,
+        "claimed_range_km_araimidc": 320
+      },
+      {
+        "name": "Long Range (LR)",
+        "pack_kwh_approx": 45,
+        "claimed_range_km_araimidc": 480
+      }
+    ],
+    "motor_output": {
+      "max_power_kw_approx": 110,
+      "max_power_bhp_approx": 145,
+      "max_torque_nm_approx": 215
+    },
+    "charging_dc_fast": "≈10–80% in ~56–60 mins on 50–60 kW DC charger",
+    "seating_capacity": 5,
+    "safety_rating": "Based on Nexon structure; EV variant emphasises safety with 6 airbags & ESC",
+    "ex_showroom_price_range_inr": "≈ ₹17–22 lakh (depends on MR/LR & Dark/ADAS editions)",
+    "key_features_highlights": [
+      "Level 2 ADAS on newer 45 kWh variants",
+      "Dark & Red Dark editions",
+      "Connected features with Tata.ev app",
+      "Regeneration modes & one-pedal-like driving feel"
+    ],
+    "notes": "Highlight real-world city range (lower than certified) & fast-charging availability."
+  },
+  {
+    "model": "Tata Punch.ev",
+    "variant_family": "EV",
+    "segment": "Electric micro SUV",
+    "body_type": "SUV",
+    "fuel_types": ["Electric"],
+    "battery_options": [
+      {
+        "pack_kwh_approx": 25,
+        "claimed_range_km_araimidc": 315
+      },
+      {
+        "pack_kwh_approx": 35,
+        "claimed_range_km_araimidc": 421
+      }
+    ],
+    "motor_output": {
+      "max_power_bhp_approx": 120,
+      "max_torque_nm_approx": 190
+    },
+    "charging_dc_fast": "DC fast ~10–80% in around 56 minutes (50 kW charger; variant dependent)",
+    "seating_capacity": 5,
+    "ex_showroom_price_range_inr": "≈ ₹10–15 lakh",
+    "key_features_highlights": [
+      "Based on popular Punch platform but EV-specific design",
+      "Good ground clearance, city-friendly size",
+      "Premium interiors with large touchscreen & digital cluster",
+      "Multiple variants & range options for city vs longer commutes"
+    ],
+    "notes": "Great product to position as a stylish, future-ready city SUV with low running cost."
+  },
+  {
+    "model": "Tata Curvv.ev",
+    "variant_family": "EV",
+    "segment": "Mid-size coupe-SUV (electric)",
+    "body_type": "Coupe-SUV",
+    "fuel_types": ["Electric"],
+    "battery_options": [
+      {
+        "pack_kwh_approx": 45,
+        "claimed_range_km_araimidc": 430
+      },
+      {
+        "pack_kwh_approx": 55,
+        "claimed_range_km_araimidc": 580
+      }
+    ],
+    "motor_output": {
+      "max_power_bhp_approx": 165,
+      "max_torque_nm_approx": 215
+    },
+    "seating_capacity": 5,
+    "ex_showroom_price_range_inr": "≈ ₹18.5–22.5 lakh (EV; ICE Curvv is cheaper)",
+    "key_features_highlights": [
+      "Coupe-style SUV design with futuristic DRLs and tail-lamps",
+      "Large 12.3\" touchscreen + 10.25\" digital cockpit",
+      "6 airbags standard, advanced safety & connected features",
+      "Positioned above Nexon.ev as a more premium EV"
+    ],
+    "notes": "Brand-new product; pricing, variants, and features may update frequently—always confirm with latest Tata.ev or dealer info."
+  }
+]

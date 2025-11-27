@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+firebase-admin
+google-generativeai
+pydantic
+python-multipart
+numpy
+faiss-cpu
+sentencepiece   
