@@ -15,7 +15,6 @@ from .config import (
     CHUNK_OVERLAP
 )
 
-# NEW: Load/Save chunk store file
 CHUNK_STORE_FILE = Path(INDEX_FILE).with_suffix(".chunks.txt")
 
 def save_chunk_store(chunks):
@@ -26,9 +25,6 @@ def save_chunk_store(chunks):
     print(f"Chunk store saved: {CHUNK_STORE_FILE}")
 
 
-# ----------------------------------------------------------
-# PDF → TEXT
-# ----------------------------------------------------------
 def extract_text_from_pdf(pdf_path: Path) -> str:
     print(f"Extracting: {pdf_path.name}")
     doc = fitz.open(str(pdf_path))
@@ -38,9 +34,6 @@ def extract_text_from_pdf(pdf_path: Path) -> str:
     return full_text
 
 
-# ----------------------------------------------------------
-# TEXT → CHUNKS
-# ----------------------------------------------------------
 def chunk_text(text: str):
     chunks = []
     start = 0
@@ -56,15 +49,12 @@ def chunk_text(text: str):
     return chunks
 
 
-# ----------------------------------------------------------
-# BUILD INDEX
-# ----------------------------------------------------------
 def rebuild_index():
     print("\n===== STARTING RAG INDEX BUILD =====")
 
     pdf_paths = list(Path(PDF_DIR).glob("*.pdf"))
     if not pdf_paths:
-        print("❌ No PDFs found in data/pdfs/")
+        print("No PDFs found in data/pdfs/")
         return
 
     all_chunks = []
@@ -80,29 +70,19 @@ def rebuild_index():
 
     print(f"Total Chunks: {len(all_chunks)}")
     if len(all_chunks) == 0:
-        print("❌ No chunks produced. PDF content empty?")
+        print("No chunks produced. PDF content empty?")
         return
 
-    # 🔥 NEW — Save chunk store for RAGEngine
     save_chunk_store(all_chunks)
 
-    # ------------------------------------------------------
-    # EMBED CHUNKS (Gemini)
-    # ------------------------------------------------------
     print("\nGenerating embeddings...")
     vectors = embed_texts(all_chunks)
     print(f"Embedding shape: {vectors.shape}")
 
-    # ------------------------------------------------------
-    # BUILD FAISS INDEX
-    # ------------------------------------------------------
     dim = vectors.shape[1]
     index = faiss.IndexFlatL2(dim)
     index.add(vectors)
 
-    # ------------------------------------------------------
-    # SAVE INDEX + METADATA
-    # ------------------------------------------------------
     Path(INDEX_DIR).mkdir(parents=True, exist_ok=True)
 
     faiss.write_index(index, str(INDEX_FILE))

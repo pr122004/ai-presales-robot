@@ -20,3 +20,4 @@ class UserContext(BaseModel):
     phone: str
     last_car: Optional[str] = None
     history: List[Message] = []
+    navigating: bool = False
